@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة bentoml للغة APL
 
 نشر نماذج تعلم الآلة. كلمات عربية للغة APL تلف حزمة Python الحقيقية `bentoml`.
